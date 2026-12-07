@@ -65,9 +65,12 @@ class KartuDestinasi extends StatelessWidget {
               child: Stack(
                 children: [
                   Positioned.fill(
-                    child: _VisualDestinasiBox(
-                      destinasi: destinasi,
-                      ukuranIkon: 56,
+                    child: Hero(
+                      tag: 'destinasi-${destinasi.id}',
+                      child: _VisualDestinasiBox(
+                        destinasi: destinasi,
+                        ukuranIkon: 56,
+                      ),
                     ),
                   ),
                   Positioned.fill(

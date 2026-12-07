@@ -49,23 +49,26 @@ class HalamanDetailDestinasi extends StatelessWidget {
       child: Stack(
         children: [
           Positioned.fill(
-            child: d.gambarAsset != null && d.gambarAsset!.isNotEmpty
-                ? Image.asset(
-                    d.gambarAsset!,
-                    fit: BoxFit.cover,
-                    errorBuilder: (context, error, stackTrace) => ColoredBox(
+            child: Hero(
+              tag: 'destinasi-${d.id}',
+              child: d.gambarAsset != null && d.gambarAsset!.isNotEmpty
+                  ? Image.asset(
+                      d.gambarAsset!,
+                      fit: BoxFit.cover,
+                      errorBuilder: (context, error, stackTrace) => ColoredBox(
+                        color: d.warna.withValues(alpha: 0.16),
+                        child: Center(
+                          child: Icon(d.ikon, size: 120, color: d.warna),
+                        ),
+                      ),
+                    )
+                  : ColoredBox(
                       color: d.warna.withValues(alpha: 0.16),
                       child: Center(
                         child: Icon(d.ikon, size: 120, color: d.warna),
                       ),
                     ),
-                  )
-                : ColoredBox(
-                    color: d.warna.withValues(alpha: 0.16),
-                    child: Center(
-                      child: Icon(d.ikon, size: 120, color: d.warna),
-                    ),
-                  ),
+            ),
           ),
           Positioned.fill(
             child: DecoratedBox(
@@ -179,6 +182,22 @@ class HalamanDetailDestinasi extends StatelessWidget {
           ),
           const SizedBox(height: 8),
           Text(d.deskripsi, style: teks.bodyLarge),
+          const SizedBox(height: 20),
+          FilledButton.tonalIcon(
+            onPressed: () {
+              ScaffoldMessenger.of(context)
+                ..hideCurrentSnackBar()
+                ..showSnackBar(
+                  SnackBar(
+                    content: Text('${d.nama} ditambahkan ke rencana kunjungan'),
+                    behavior: SnackBarBehavior.floating,
+                    duration: const Duration(seconds: 2),
+                  ),
+                );
+            },
+            icon: const Icon(Icons.bookmark_add_outlined),
+            label: const Text('Simpan Rencana Kunjungan'),
+          ),
         ],
       ),
     );
