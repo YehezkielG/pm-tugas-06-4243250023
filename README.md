@@ -21,16 +21,16 @@
 ### Tangkapan Layar (Ponsel & Tablet / Layar Lebar)
 
 #### Ponsel — Halaman Daftar
-![Ponsel Halaman Daftar](assets/images/phone_.jpg)
+![Ponsel Halaman Daftar](assets/images/phone_list.png)
 
 #### Ponsel — Halaman Detail
-![Ponsel Halaman Detail](assets/images/phone_detail.jpg)
+![Ponsel Halaman Detail](assets/images/phone_detail.png)
 
 #### Tablet / Layar Lebar — Halaman Daftar
-![Tablet Halaman Daftar](assets/images/tablet_daftar.jpg)
+![Tablet Halaman Daftar](assets/images/tablet_list.png)
 
 #### Tablet / Layar Lebar — Halaman Detail
-![Tablet Halaman Detail](assets/images/tablet_detail.jpg)
+![Tablet Halaman Detail](assets/images/tablet_detail.png)
 
 ---
 
@@ -61,4 +61,4 @@ flutter test
 ---
 
 ## E. Pernyataan Penggunaan AI
-Asisten AI digunakan sebagai alat bantu untuk menulis pengujian widget, serta menyusun dokumentasi README. Pengujian di browser dan verifikasi hasil akhir dilakukan langsung oleh mahasiswa.
+Asisten AI digunakan sebagai alat bantu untuk menulis pengujian widget, serta menyusun dokumentasi README. Pengujian di browser dan verifikasi hasil akhir dilakukan langsung oleh mahasiswa(saya).
